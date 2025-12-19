@@ -1,0 +1,13 @@
+import math
+a = int(input())
+b = int(input())
+c = int(input())
+A = (b ** 2 + c ** 2 - a ** 2)  / (2 * b * c)
+B = (a ** 2 + c ** 2 - b ** 2) / (2 * a * c)
+C = (b ** 2 + a ** 2 - c ** 2) / (2 * b * a)
+A1 = math.degrees(math.acos(A))
+B1 = math.degrees(math.acos(B))
+C1 = math.degrees(math.acos(C))
+print(A1)
+print(B1)
+print(C1)
